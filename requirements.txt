@@ -1,0 +1,6 @@
+requests
+PyAutoGUI
+pywinauto
+psutil
+pywin32
+Pillow
